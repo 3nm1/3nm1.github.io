@@ -1,15 +1,17 @@
 ---
 permalink: /404.html
 layout: default
+title: Sidan finns inte
+sitemap: false
 ---
 
 <style type="text/css" media="screen">
-  .container {
+  .Missing {
     margin: 10px auto;
-    max-width: 600px;
+    max-width: 36rem;
     text-align: center;
   }
-  h1 {
+  .Missing h1 {
     margin: 30px 0;
     font-size: 4em;
     line-height: 1;
@@ -17,9 +19,8 @@ layout: default
   }
 </style>
 
-<div class="container">
+<div class="Missing">
   <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+  <p><strong>Sidan finns inte.</strong></p>
+  <p>Länken kan vara gammal. Gå till <a href="{{ '/' | relative_url }}">startsidan</a>.</p>
 </div>

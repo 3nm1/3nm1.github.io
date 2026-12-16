@@ -1,0 +1,10 @@
+<footer class="Site__footer o-circuited">
+  <div class="Container">
+    <p>
+      {{ site.author | default: site.title }}<br>
+      <small class="o-muted">Byggd med <a href="https://jekyllrb.com/">Jekyll</a> och temat <a href="https://github.com/coogie/oscailte">Oscailte</a></small>.
+    </p>
+
+    {%- include social.html -%}
+  </div>
+</footer>
