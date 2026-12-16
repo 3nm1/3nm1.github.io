@@ -3,6 +3,36 @@
   justify-content: center;
 }
 
+.LangSwitch {
+  align-items: center;
+  display: flex;
+  gap: 0.35rem;
+  justify-content: center;
+}
+
+.LangSwitch a {
+  border: 1px solid var(--color-primary, #00a6ed);
+  border-radius: 3px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.35rem 0.5rem;
+  text-decoration: none;
+}
+
+.LangSwitch a.is-active {
+  background: var(--color-primary, #00a6ed);
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .Header .Container {
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
 .Lead {
   font-size: 1.2rem;
   max-width: 42rem;

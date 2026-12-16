@@ -2,7 +2,7 @@
   <div class="Container">
     <p>
       {{ site.author | default: site.title }}<br>
-      <small class="o-muted">Byggd med <a href="https://jekyllrb.com/">Jekyll</a> och temat <a href="https://github.com/coogie/oscailte">Oscailte</a></small>.
+      <small class="o-muted">{% if page.lang == "en" %}Built with <a href="https://jekyllrb.com/">Jekyll</a> and the <a href="https://github.com/coogie/oscailte">Oscailte</a> theme.{% else %}Byggd med <a href="https://jekyllrb.com/">Jekyll</a> och temat <a href="https://github.com/coogie/oscailte">Oscailte</a>.{% endif %}</small>
     </p>
 
     {%- include social.html -%}

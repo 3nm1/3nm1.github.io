@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: sv
+ref: about
 title: Om
 permalink: /om/
 redirect_from:
@@ -18,13 +20,13 @@ Sedan ville jag ta reda på vad jag skulle bli som vuxen. Jag läste datateknik 
 
 Efter några år satte jag mig i skolbänken igen och läste automation. När jag var klar blev jag anställd på ett av företagen jag hade besökt under utbildningen. De byggde maskiner efter kundens behov, och jag ritade scheman och programmerade. Efter två år behövde företaget dra ner, och jag sökte mig vidare.
 
-Jag hamnade i konsultbranschen. Uppdragen blev större, och jag fick bredda mig. Åren efter det, inklusive tiden som underhållsingenjör, finns under [Erfarenhet]({{ '/erfarenhet/' | relative_url }}) och [Projekt]({{ '/projekt/' | relative_url }}).
+Jag hamnade i konsultbranschen. Uppdragen blev större, och jag fick bredda mig. Vägen därifrån, via underhåll och tillbaka till projekt, finns under [Erfarenhet]({{ '/erfarenhet/' | relative_url }}) och [Projekt]({{ '/projekt/' | relative_url }}).
 
 > Försöker göra världen lite bättre än när jag fann den.
 
 ## Scouterna
 
-Jag har varit scoutledare i Färjestadens scoutkår sedan oktober 1998, för scouter i årskurs 6–9 och för gymnasieungdomar. Det har gett mig ledarskapserfarenhet och en känsla för gruppdynamik: hur man får ungdomar att ifrågasätta, testa och leda varandra.
+Jag är scoutledare i Färjestadens scoutkår sedan oktober 1998, för scouter i årskurs 6–9 och för gymnasieungdomar. Det har gett mig ledarskapserfarenhet och en känsla för gruppdynamik: hur man får ungdomar att ifrågasätta, testa och leda varandra.
 
 Att vara scout är att göra sitt bästa för att bli den bästa versionen av sig själv, och att tillsammans med kompisar ge sig ut på äventyr och prova nya saker.
 

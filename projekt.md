@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: sv
+ref: projects
 title: Projekt
 permalink: /projekt/
 ---

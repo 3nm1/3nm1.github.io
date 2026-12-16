@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: sv
+ref: skills
 title: Kompetens
 permalink: /kompetens/
 ---
@@ -19,6 +21,7 @@ Det här är områden och verktyg som återkommer i uppdragen, inte en betygsatt
   <li>Robotprogrammering</li>
   <li>Uppdragsledning</li>
   <li>Driftsättning</li>
+  <li>Nätverk i anläggningar</li>
 </ul>
 
 ## Verktyg
@@ -27,13 +30,17 @@ Det här är områden och verktyg som återkommer i uppdragen, inte en betygsatt
   <li>Eplan P8</li>
   <li>Elprocad</li>
   <li>Siemens TIA Portal</li>
+  <li>PLCnext Engineer</li>
   <li>Mitsubishi GX Works</li>
   <li>Mitsubishi GT Designer</li>
   <li>Allen-Bradley RSLogix 5000</li>
   <li>FactoryTalk</li>
+  <li>ABB RobotStudio</li>
+  <li>ABB Pluto Manager</li>
   <li>Schneider Electric PacDrive 3</li>
   <li>Citect</li>
-  <li>ABB RobotStudio</li>
+  <li>Node-RED</li>
+  <li>ZeroTier</li>
   <li>Motoman</li>
 </ul>
 
@@ -46,7 +53,7 @@ Mikrokontroller, enkortsdatorer, nätverk och LaTeX. Bakgrunden inom elektronik,
 <article class="Role" markdown="1">
 
 ### Automationstekniker
-**Elajo Technical Education Center AB** · 2007–2009
+**Elajo Technical Education Center AB** · 2006–2008
 </article>
 
 <article class="Role" markdown="1">

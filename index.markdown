@@ -1,9 +1,12 @@
 ---
 layout: home
+lang: sv
+ref: home
 title: Hem
+hero: "Elkonstruktion, PLC och robotar.<br>Från schema till driftsättning."
 ---
 
-<p class="Lead">Jag är automationsingenjör och har arbetat med elkonstruktion, PLC, HMI, SCADA och robotar, både som konsult och i underhåll. Här finns vad jag har gjort, och hur du når mig.</p>
+<p class="Lead">Jag är automationsingenjör och arbetar med elkonstruktion, PLC, HMI, SCADA och robotar, både i projekt, underhåll och som konsult. Här finns vad jag har gjort, och hur du når mig.</p>
 
 <div class="HomeGrid">
   <a class="HomeCard" href="{{ '/om/' | relative_url }}">
@@ -12,7 +15,7 @@ title: Hem
   </a>
   <a class="HomeCard" href="{{ '/erfarenhet/' | relative_url }}">
     <h2>Erfarenhet</h2>
-    <p>Underhåll på Kährs och konsultår på Rejlers, från schema till drift.</p>
+    <p>BK Tech Group, Kährs och konsultåren på Rejlers.</p>
   </a>
   <a class="HomeCard" href="{{ '/projekt/' | relative_url }}">
     <h2>Projekt</h2>
@@ -24,6 +27,6 @@ title: Hem
   </a>
   <a class="HomeCard" href="{{ '/kontakt/' | relative_url }}">
     <h2>Kontakt</h2>
-    <p>E-post och LinkedIn. Jag bor i Mörbylånga.</p>
+    <p>E-post, telefon och LinkedIn. Jag bor i Mörbylånga.</p>
   </a>
 </div>
