@@ -1,0 +1,25 @@
+{%- assign current_lang = page.lang | default: site.lang | default: "sv" -%}
+{%- assign home_url = "/" -%}
+{%- assign home_pages = site.pages | where: "ref", "home" -%}
+{%- for home_page in home_pages -%}
+  {%- if home_page.lang == current_lang -%}
+    {%- assign home_url = home_page.url -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<header class="Header">
+  <div class="Container">
+    {% if site.title %}
+    <h1 class="Header__title">
+      <a href="{{ home_url | relative_url }}">
+        {{ site.title }}
+        <br>
+        <small class="Header__subtitle">{% if current_lang == "en" %}Automation engineer{% else %}Automationsingenjör{% endif %}</small>
+      </a>
+    </h1>
+    {% endif %}
+
+    {% include navigation.html %}
+    {% include lang-switch.html %}
+  </div>
+</header>

@@ -9,6 +9,15 @@
   <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  {%- if page.ref -%}
+    {%- assign versions = site.pages | where: "ref", page.ref -%}
+    {%- for version in versions -%}
+  <link rel="alternate" hreflang="{{ version.lang }}" href="{{ version.url | absolute_url }}">
+      {%- if version.lang == "sv" -%}
+  <link rel="alternate" hreflang="x-default" href="{{ version.url | absolute_url }}">
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
   <script>
     window.OSCAILTE_DNT =
       window.doNotTrack === "1" ||

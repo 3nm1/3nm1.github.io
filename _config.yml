@@ -28,6 +28,11 @@ header_pages:
   - projekt.md
   - kompetens.md
   - kontakt.md
+  - en/about.md
+  - en/experience.md
+  - en/projects.md
+  - en/skills.md
+  - en/contact.md
 
 show_excerpts: true
 

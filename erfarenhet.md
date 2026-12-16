@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: sv
+ref: experience
 title: Erfarenhet
 permalink: /erfarenhet/
 redirect_from:
@@ -9,12 +11,33 @@ redirect_from:
 
 # Erfarenhet
 
-Rollerna nedan följer mitt CV från 2023. Där ett slutdatum saknas lämnade CV:t tjänsten öppen. En aktuell bild får du om du [hör av dig]({{ '/kontakt/' | relative_url }}).
+Rollerna följer mitt CV, med den senaste tjänsten först.
+
+<article class="Role" markdown="1">
+
+## El- och automationsingenjör
+**BK Tech Group AB** · maj 2023 – nuvarande · Blomstermåla
+
+- Ansvarig för el- och automationsfrågor i projekt
+- Felsökning av befintlig PLC-logik
+- Stöd till servicepersonal och underhållselektriker
+- Ansvarig för uppstart och drifttagning av nya anläggningar
+- Ansvarig för servrar och nätverk i anläggningarna
+- Funktionsbeskrivningar och driftdokument
+
+<ul class="Tags o-list-bare">
+  <li>PLCnext Engineer</li>
+  <li>Siemens TIA Portal</li>
+  <li>ABB Pluto Manager</li>
+  <li>ZeroTier</li>
+  <li>Node-RED</li>
+</ul>
+</article>
 
 <article class="Role" markdown="1">
 
 ## Underhållsingenjör
-**AB Gustav Kähr** · januari 2022 – · Nybro
+**AB Gustav Kähr** · januari 2022 – maj 2023 · Nybro
 
 - Förbättringsprojekt, bland annat utbyte av befintliga styrsystem
 - Felsökning av befintlig PLC-logik

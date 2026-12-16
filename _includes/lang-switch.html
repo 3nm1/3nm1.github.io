@@ -1,0 +1,18 @@
+{%- assign current_lang = page.lang | default: site.lang | default: "sv" -%}
+{%- assign sv_url = "/" -%}
+{%- assign en_url = "/en/" -%}
+{%- if page.ref -%}
+  {%- assign versions = site.pages | where: "ref", page.ref -%}
+  {%- for version in versions -%}
+    {%- if version.lang == "sv" -%}
+      {%- assign sv_url = version.url -%}
+    {%- elsif version.lang == "en" -%}
+      {%- assign en_url = version.url -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+<div class="LangSwitch">
+  <a href="{{ sv_url | relative_url }}" hreflang="sv" lang="sv"{% if current_lang == "sv" %} class="is-active" aria-current="page"{% endif %}>SV</a>
+  <a href="{{ en_url | relative_url }}" hreflang="en" lang="en"{% if current_lang == "en" %} class="is-active" aria-current="page"{% endif %}>EN</a>
+</div>
